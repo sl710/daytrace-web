@@ -8,6 +8,7 @@
   - `<link rel="icon" href="favicon.png" type="image/png" />`
   - `<link rel="stylesheet" href="style.css" />`
 - 圖片資產統一放於 `images/`（如未來加入 App 截圖），並補齊 `alt` 文字與適當壓縮。
+- 官網已啟用 Vercel `cleanUrls: true`，所有對外網址統一不帶 `.html`。
 
 ## 2. 語氣與合規底線
 - 使用台灣繁體中文日常慣用語，安靜、克制、留白、不說教。
